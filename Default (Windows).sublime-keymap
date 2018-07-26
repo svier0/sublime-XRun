@@ -1,0 +1,3 @@
+[
+	{ "keys": ["alt+r","alt+r"], "command": "xrun", "args":{ "paths": [],"dirs":[],"files":[],"autorun":"dev" } },
+]

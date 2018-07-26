@@ -1,0 +1,33 @@
+[
+    {
+        "id": "preferences",
+        "children": [
+            {
+                "caption": "Package Settings",
+                "mnemonic": "P",
+                "id": "package-settings",
+                "children": [
+                    {
+                        "caption": "XRun",
+                        "id": "xrun-settings",
+                        "children": [
+                            {
+                                "caption": "设置",
+                                "command": "edit_settings",
+                                "args": {
+                                    "base_file": "${packages}/xdemo/xrun.sublime-settings",
+                                    "default": "{\n    \"npm_path\": \"\",\n    \"pnpm_path\": \"\",\n    \"bun_path\": \"\"\n}"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "caption": "运行(R)",
+                "mnemonic": "R",
+                "command": "xrun",
+            }
+        ]
+    },
+]
